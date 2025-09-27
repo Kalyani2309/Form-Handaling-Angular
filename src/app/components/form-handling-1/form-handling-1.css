@@ -1,0 +1,9 @@
+.ng-touched
+{
+    background-color: violet;
+}
+
+.ng-valid
+{
+    background-color: greenyellow;
+}
